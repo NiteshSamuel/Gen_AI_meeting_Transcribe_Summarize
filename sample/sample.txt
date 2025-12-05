@@ -1,0 +1,47 @@
+[00:00] Alice: Good morning everyone. Let’s start today’s project sync for the mobile app release. Goal: review last week’s progress and decide next steps.
+
+[00:15] Bob: Backend update: authentication module is complete — JWT login and role-based access control merged into main on Friday.
+
+[00:32] Alice: Any blockers?
+
+[00:35] Bob: Token refresh logic had a bug but it's resolved. Final changes are pushed to main. (Timestamp: 00:35)
+
+[00:50] Carol: Frontend update: dashboard UI is ~80% complete. Charts and summary cards are implemented. Waiting on the activity logs API from Bob to finish integration.
+
+[01:10] Bob: I will deliver the activity logs API by Wednesday end of day. (Action item: Bob — deliver activity logs API — Due: Wednesday EOD — Timestamp: 01:10)
+
+[01:15] Alice: Carol, after you get the API, how long for integration?
+
+[01:20] Carol: Integration will take ~2 days. I should be done by Friday. (Action item: Carol — integrate activity logs — Due: Friday — Timestamp: 01:20)
+
+[01:28] Alice: Great. Testing — David, status?
+
+[01:35] David: QA prepared test cases for user login, dashboard loading, and navigation. Full regression testing can start once activity logs are integrated.
+
+[01:52] Alice: Plan: start regression testing on Monday next week. (Decision: Start full regression testing on Monday — Timestamp: 01:52)
+
+[02:00] Bob: Hosting estimate: AWS cost ~ $120/month for staging + production.
+
+[02:15] Alice: Any objections to the budget?
+
+[02:18] Carol: No objections.
+
+[02:20] David: Agreed.
+
+[02:22] Alice: Decision: Proceed with AWS hosting plan at $120/month. (Decision: Use AWS hosting at $120/month — Timestamp: 02:22)
+
+[02:30] Bob: I will provision the staging environment by Thursday. (Action item: Bob — provision staging environment — Due: Thursday — Timestamp: 02:30)
+
+[02:38] Alice: Recap of action items:
+- Bob → Deliver activity logs API → Wednesday EOD. (00:10/01:10)
+- Carol → Complete frontend integration of activity logs → Friday. (01:20)
+- David → Start full regression testing → Monday. (01:52)
+- Bob → Provision staging environment → Thursday. (02:30)
+
+[03:05] Alice: Anything else?
+
+[03:08] Carol: Nothing more.
+
+[03:10] David: Nothing.
+
+[03:12] Alice: Thanks everyone. Meeting adjourned.

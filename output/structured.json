@@ -1,0 +1,98 @@
+{
+  "title": "Mobile App Release Project Sync",
+  "summary": "Team reviewed backend, frontend, and QA progress for the mobile app release. Decided to start full regression testing on Monday and proceed with AWS hosting at $120/month. Action items were assigned for API delivery, frontend integration, staging provisioning, and kicking off regression testing.",
+  "attendees": [
+    "Alice",
+    "Bob",
+    "Carol",
+    "David"
+  ],
+  "decisions": [
+    {
+      "decision": "Start full regression testing on Monday",
+      "by": "Alice",
+      "timestamp": "01:52"
+    },
+    {
+      "decision": "Proceed with AWS hosting plan at $120/month",
+      "by": "Alice",
+      "timestamp": "02:22"
+    }
+  ],
+  "action_items": [
+    {
+      "task": "Deliver activity logs API",
+      "owner": "Bob",
+      "due": "Wednesday EOD",
+      "timestamp": "01:10"
+    },
+    {
+      "task": "Integrate activity logs into frontend",
+      "owner": "Carol",
+      "due": "Friday",
+      "timestamp": "01:20"
+    },
+    {
+      "task": "Start full regression testing",
+      "owner": "David",
+      "due": "Monday",
+      "timestamp": "01:52"
+    },
+    {
+      "task": "Provision staging environment",
+      "owner": "Bob",
+      "due": "Thursday",
+      "timestamp": "02:30"
+    }
+  ],
+  "important_timestamps": [
+    {
+      "time": "00:00",
+      "note": "Kickoff and goals for project sync"
+    },
+    {
+      "time": "00:15",
+      "note": "Backend: Auth module complete; JWT and RBAC merged to main"
+    },
+    {
+      "time": "00:35",
+      "note": "Token refresh bug resolved; final changes pushed"
+    },
+    {
+      "time": "00:50",
+      "note": "Frontend: Dashboard UI ~80% complete; waiting on activity logs API"
+    },
+    {
+      "time": "01:10",
+      "note": "Action item: Bob to deliver activity logs API by Wednesday EOD"
+    },
+    {
+      "time": "01:20",
+      "note": "Action item: Carol to integrate activity logs by Friday"
+    },
+    {
+      "time": "01:35",
+      "note": "QA: Test cases prepared; regression to start after integration"
+    },
+    {
+      "time": "01:52",
+      "note": "Decision: Start full regression testing on Monday"
+    },
+    {
+      "time": "02:00",
+      "note": "AWS cost estimate: ~$120/month for staging + production"
+    },
+    {
+      "time": "02:22",
+      "note": "Decision: Proceed with AWS hosting plan at $120/month"
+    },
+    {
+      "time": "02:30",
+      "note": "Action item: Bob to provision staging environment by Thursday"
+    },
+    {
+      "time": "02:38",
+      "note": "Recap of action items"
+    }
+  ]
+}
